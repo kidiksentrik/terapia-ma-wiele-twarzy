@@ -259,13 +259,13 @@ export default function EducationalVideos() {
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="hero-enter glass-modal relative w-full max-w-xl overflow-hidden rounded-[26px] p-6 sm:p-8"
+            className="hero-enter glass-modal relative w-full max-w-xl max-h-[90vh] overflow-y-auto rounded-[26px] p-5 sm:p-8"
           >
             <button
               type="button"
               onClick={() => setActiveVideo(null)}
               aria-label="Zamknij podgląd odcinka"
-              className="absolute right-4 top-4 flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/[0.05] text-slate-300 transition hover:bg-white/[0.12] hover:text-white"
+              className="absolute right-4 top-4 z-20 flex h-9 w-9 items-center justify-center rounded-full border border-white/25 bg-[#030816]/85 text-white transition hover:bg-white/20"
             >
               <X className="h-4 w-4" />
             </button>

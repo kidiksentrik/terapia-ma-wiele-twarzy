@@ -39,24 +39,24 @@ export default function Navbar({ onOpenWelcome }) {
             : 'bg-transparent py-5'
         }`}
       >
-        <div className="mx-auto flex max-w-[1200px] items-center justify-between px-5 sm:px-8">
+        <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-2 px-4 sm:px-8">
           <a
             href="#"
-            className="group flex items-center gap-3 text-left focus:outline-none"
+            className="group flex min-w-0 items-center gap-2.5 sm:gap-3 text-left focus:outline-none"
           >
-            <span className="relative flex h-9 w-9 items-center justify-center rounded-xl border border-sky-300/25 bg-gradient-to-br from-blue-500/30 via-sky-400/15 to-indigo-500/25">
+            <span className="relative flex h-8 w-8 sm:h-9 sm:w-9 shrink-0 items-center justify-center rounded-xl border border-sky-300/25 bg-gradient-to-br from-blue-500/30 via-sky-400/15 to-indigo-500/25">
               <svg
                 viewBox="0 0 24 24"
                 fill="none"
-                className="h-4.5 w-4.5 text-sky-200"
+                className="h-4 w-4 sm:h-4.5 sm:w-4.5 text-sky-200"
                 aria-hidden="true"
               >
                 <circle cx="10" cy="12" r="5.5" stroke="currentColor" strokeWidth="1.75" />
                 <circle cx="14.5" cy="12" r="5.5" stroke="#60A5FA" strokeWidth="1.75" strokeOpacity="0.85" />
               </svg>
             </span>
-            <div className="leading-tight">
-              <span className="block font-display text-[15px] font-semibold tracking-[-0.02em] text-white">
+            <div className="min-w-0 leading-tight">
+              <span className="block truncate font-display text-[13.5px] sm:text-[15px] font-semibold tracking-[-0.02em] text-white">
                 Terapia ma wiele twarzy
               </span>
               <span className="hidden sm:block font-mono text-[10px] uppercase tracking-[0.14em] text-[#7D96BE]">
@@ -77,7 +77,7 @@ export default function Navbar({ onOpenWelcome }) {
             ))}
           </nav>
 
-          <div className="flex items-center gap-2.5">
+          <div className="flex shrink-0 items-center gap-2 sm:gap-2.5">
             <button
               type="button"
               onClick={onOpenWelcome}
@@ -90,7 +90,7 @@ export default function Navbar({ onOpenWelcome }) {
 
             <a
               href="#informator"
-              className="rounded-full bg-white px-4 sm:px-5 py-2 text-xs sm:text-sm font-semibold text-[#040B1C] transition duration-200 hover:-translate-y-0.5 hover:bg-sky-50"
+              className="whitespace-nowrap rounded-full bg-white px-3.5 sm:px-5 py-2 text-center text-xs sm:text-sm font-semibold text-[#040B1C] transition duration-200 hover:-translate-y-0.5 hover:bg-sky-50"
             >
               Gdzie po pomoc
             </a>
@@ -99,7 +99,7 @@ export default function Navbar({ onOpenWelcome }) {
               type="button"
               onClick={() => setMobileOpen((v) => !v)}
               aria-label="Otwórz menu"
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/[0.05] text-slate-200 lg:hidden"
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/15 bg-[#07142E]/90 text-slate-200 lg:hidden"
             >
               {mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
             </button>
@@ -107,7 +107,7 @@ export default function Navbar({ onOpenWelcome }) {
         </div>
 
         {mobileOpen && (
-          <div className="mx-4 mt-3 rounded-2xl glass-panel p-5 lg:hidden">
+          <div className="mx-4 mt-3 rounded-2xl border border-sky-300/20 bg-[#050E22]/98 p-5 shadow-2xl lg:hidden">
             <div className="flex flex-col gap-3">
               {NAV_LINKS.map((link) => (
                 <a

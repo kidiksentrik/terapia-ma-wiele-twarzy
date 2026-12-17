@@ -139,7 +139,7 @@ export default function FaqAndContact({ onOpenWelcome }) {
         </div>
       </section>
 
-      <footer className="border-t border-sky-200/10 bg-[#030816] py-9">
+      <footer className="border-t border-sky-200/10 bg-[#030816] pt-9 pb-24 sm:pb-9">
         <div className="mx-auto flex max-w-[1200px] flex-col sm:flex-row items-center justify-between gap-4 px-5 sm:px-8 text-xs text-[#7991B8]">
           <div>
             <span className="font-semibold text-[#C8D8F0]">

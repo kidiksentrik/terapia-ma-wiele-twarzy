@@ -296,7 +296,7 @@ export default function EducationalModules({ activeModuleId, onSelectModule }) {
                       <span className="block font-mono text-[10px] uppercase tracking-[0.12em] text-sky-300/80">
                         Dział {mod.num}
                       </span>
-                      <span className="block truncate text-sm font-semibold">
+                      <span className="block text-sm font-semibold leading-snug">
                         {mod.title}
                       </span>
                     </div>
@@ -323,7 +323,7 @@ export default function EducationalModules({ activeModuleId, onSelectModule }) {
                   <span className="block font-mono text-[10px] uppercase tracking-[0.12em] text-sky-300">
                     Osobna sekcja · Małopolska
                   </span>
-                  <span className="block truncate text-sm font-semibold text-white">
+                  <span className="block text-sm font-semibold leading-snug text-white">
                     Informator placówek i telefonów pomocy
                   </span>
                 </div>

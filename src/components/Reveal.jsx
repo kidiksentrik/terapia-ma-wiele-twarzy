@@ -12,14 +12,14 @@ function getSharedObserver() {
         for (const entry of entries) {
           const cb = listenerMap.get(entry.target);
           if (!cb) continue;
-          if (entry.intersectionRatio >= 0.08) {
+          if (entry.isIntersecting) {
             cb(true);
-          } else if (!entry.isIntersecting) {
+          } else {
             cb(false);
           }
         }
       },
-      { threshold: [0, 0.08] }
+      { threshold: 0.01 }
     );
   }
   return sharedObserver;
@@ -88,7 +88,7 @@ export function ParallaxImage({
       )}
 
       {caption && (
-        <div className="glass-pill absolute bottom-4 left-4 right-4 sm:right-auto rounded-full px-4 py-2 text-xs font-medium text-slate-100/95">
+        <div className="glass-pill absolute bottom-3.5 left-3.5 right-3.5 sm:bottom-4 sm:left-4 sm:right-auto rounded-2xl sm:rounded-full px-3.5 sm:px-4 py-2 text-[11px] sm:text-xs leading-snug font-medium text-slate-100/95">
           {caption}
         </div>
       )}
