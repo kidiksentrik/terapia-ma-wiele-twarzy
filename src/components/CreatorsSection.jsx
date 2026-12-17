@@ -20,7 +20,7 @@ export default function CreatorsSection() {
           <p className="mt-4 text-[16px] sm:text-[18px] leading-relaxed text-[#D0E0F7] lg:whitespace-nowrap">
             Studentki I roku Terapii Zajęciowej 2026/2027, w składzie:{' '}
             <span className="font-semibold text-white">
-              Julia Flaga, Kaja Florek
+              Julia Flaga oraz Kaja Florek
             </span>
           </p>
         </div>
